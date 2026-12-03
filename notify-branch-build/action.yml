@@ -15,12 +15,13 @@ runs:
   steps:
     - name: Get PR number
       id: pr
-      uses: kamatama41/get-pr-number-action@v1
+      uses: kamatama41/get-pr-number-action@ff143e03abaa79d346ca5407d49d335b5def979e # v1.0.1
       with:
         github_token: ${{ inputs.github-token }}
     - name: Setup gh-pr-comment
-      uses: at-wat/setup-gh-pr-comment@v0
+      uses: at-wat/setup-gh-pr-comment@f87218fc5d5780a3f4eeea592856fd13c5dac0d2 # v0.3.6
       with:
+        version: v0.11.23
         token: ${{ inputs.github-token }}
     - name: Notify
       shell: bash
