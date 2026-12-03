@@ -7,7 +7,7 @@
       "description": "アクションの version 入力で入れるツールの版を、直前の renovate: コメントをもとに上げる",
       "managerFilePatterns": ["/(^|/)action\\.ya?ml$/"],
       "matchStrings": [
-        "# renovate: datasource=(?<datasource>\\S+) depName=(?<depName>\\S+)\\s+version:\\s*(?<currentValue>\\S+)"
+        "# renovate: datasource=(?<datasource>\\S+) depName=(?<depName>\\S+)\\s+version:\\s*[\"']?(?<currentValue>[^\"'\\s]+)"
       ]
     }
   ],
