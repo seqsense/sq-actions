@@ -21,7 +21,7 @@ runs:
     - name: Setup gh-pr-comment
       uses: at-wat/setup-gh-pr-comment@f87218fc5d5780a3f4eeea592856fd13c5dac0d2 # v0.3.6
       with:
-        # 既定の latest では実行のたびに取得する版が変わり得るので固定する
+        # Pin the version because the default `latest` may resolve to a different version on each run
         # renovate: datasource=github-releases depName=at-wat/gh-pr-comment
         version: v0.11.23
         token: ${{ inputs.github-token }}
