@@ -23,7 +23,7 @@ runs:
       with:
         # 既定の latest では実行のたびに取得する版が変わり得るので固定する
         # renovate: datasource=github-releases depName=at-wat/gh-pr-comment
-        version: v0.11.23
+        version: v0.11.25
         token: ${{ inputs.github-token }}
     - name: Notify
       shell: bash
