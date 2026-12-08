@@ -4,7 +4,7 @@
   "customManagers": [
     {
       "customType": "regex",
-      "description": "アクションの version 入力で入れるツールの版を、直前の renovate: コメントをもとに上げる",
+      "description": "Update tool versions installed via an action's `version` input, based on the preceding `renovate:` comment",
       "managerFilePatterns": ["/(^|/)action\\.ya?ml$/"],
       "matchStrings": [
         "# renovate: datasource=(?<datasource>\\S+) depName=(?<depName>\\S+)\\s+version:\\s*[\"']?(?<currentValue>[^\"'\\s]+)"
