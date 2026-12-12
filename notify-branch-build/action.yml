@@ -23,7 +23,7 @@ runs:
       with:
         # Pin the version because the default `latest` may resolve to a different version on each run
         # renovate: datasource=github-releases depName=at-wat/gh-pr-comment
-        version: v0.11.23
+        version: v0.11.25
         token: ${{ inputs.github-token }}
     - name: Notify
       shell: bash
